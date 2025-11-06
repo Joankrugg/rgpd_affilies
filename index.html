@@ -1,0 +1,293 @@
+<!doctype html>
+<html lang="fr">
+<head>
+  <meta charset="utf-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1" />
+  <title>Charte de Confidentialité – Affiliés Keens.life</title>
+  <meta name="description" content="Charte de Confidentialité et de Protection des Données Personnelles – Affiliés Keens.life (version premium)." />
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+  <style>
+    :root{
+      --bg:#0b0c10;            /* fond profond */
+      --card:#111217;          /* cartes */
+      --muted:#9aa3ae;         /* texte secondaire */
+      --text:#eef2f6;          /* texte principal */
+      --accent:#7c9cff;        /* bleu keens */
+      --accent-2:#60d394;      /* vert validation */
+      --warning:#ffce5c;       /* jaune attention */
+      --danger:#ff7b7b;        /* rouge alerte */
+      --border:rgba(255,255,255,.08);
+      --max:980px;
+    }
+    *,*::before,*::after{box-sizing:border-box}
+    html,body{height:100%}
+    body{
+      margin:0; font:16px/1.6 system-ui,-apple-system,Segoe UI,Roboto,Ubuntu,Cantarell,Noto Sans,sans-serif;
+      color:var(--text);
+      background:radial-gradient(1200px 800px at 10% -10%, rgba(124,156,255,.15), transparent),
+                 radial-gradient(1000px 700px at 110% 10%, rgba(96,211,148,.12), transparent),
+                 var(--bg);
+    }
+    a{color:var(--accent); text-decoration:none}
+    a:hover{text-decoration:underline}
+    .wrap{max-width:var(--max); margin-inline:auto; padding:24px}
+    header{display:flex; gap:16px; align-items:center; justify-content:space-between; margin-block:8px 24px}
+    .brand{display:flex; gap:12px; align-items:center}
+    .logo{width:44px; height:44px; border-radius:12px; background:linear-gradient(135deg, var(--accent), var(--accent-2));
+      box-shadow:0 10px 30px rgba(124,156,255,.25), inset 0 0 0 2px rgba(255,255,255,.15);}
+    .brand h1{font-size:18px; margin:0}
+    .meta{color:var(--muted); font-size:14px}
+    .badge{display:inline-flex; align-items:center; gap:8px; padding:.25rem .6rem; border:1px solid var(--border); border-radius:999px; background:rgba(255,255,255,.03)}
+
+    .grid{display:grid; grid-template-columns:280px 1fr; gap:24px}
+    @media (max-width: 900px){.grid{grid-template-columns:1fr}}
+
+    nav.toc{position:sticky; top:16px; align-self:start; border:1px solid var(--border); border-radius:16px; padding:16px; background:var(--card)}
+    nav.toc h2{margin:0 0 8px; font-size:14px; letter-spacing:.04em; text-transform:uppercase; color:var(--muted)}
+    .toc ul{list-style:none; padding:0; margin:0}
+    .toc li{margin:.35rem 0}
+    .toc a{color:var(--text)}
+    .toc a small{color:var(--muted)}
+
+    main article{border:1px solid var(--border); background:rgba(17,18,23,.66); backdrop-filter:saturate(1.2) blur(6px); border-radius:18px; padding:24px}
+    article h2{margin-top:28px; font-size:22px}
+    article h3{margin-top:20px; font-size:18px}
+    article p, article li{color:#e6ebf2}
+    .callout{border-left:3px solid var(--accent); background:rgba(124,156,255,.08); padding:12px 14px; border-radius:8px; margin:14px 0}
+    .table{width:100%; border-collapse:collapse; margin:10px 0 18px}
+    .table th,.table td{border:1px solid var(--border); text-align:left; padding:10px}
+    .table th{color:var(--muted); font-weight:600}
+    .kbd{border:1px solid var(--border); padding:.1rem .4rem; border-radius:6px; background:#0e1016}
+    .hr{height:1px; background:var(--border); border:0; margin:16px 0}
+
+    footer{margin:32px 0 12px; color:var(--muted); font-size:14px}
+
+    /* Impression */
+    @media print{
+      body{background:#fff; color:#111}
+      nav.toc{position:static}
+      .logo{box-shadow:none}
+      a{color:#111}
+      .wrap{padding:0}
+      .grid{grid-template-columns:1fr}
+      main article, nav.toc{border-color:#ddd; background:#fff}
+    }
+  </style>
+</head>
+<body>
+  <div class="wrap">
+    <header>
+      <div class="brand">
+        <div class="logo" aria-hidden="true"></div>
+        <div>
+          <h1>Charte de Confidentialité & Protection des Données – Affiliés</h1>
+          <div class="meta">Keens.life · Dernière mise à jour : 6 novembre 2025 · Europe/Paris</div>
+        </div>
+      </div>
+      <div class="badge">Version : <strong>v1.0</strong></div>
+    </header>
+
+    <div class="grid">
+      <nav class="toc" aria-label="Table des matières">
+        <h2>Sommaire</h2>
+        <ul>
+          <li><a href="#intro">1. Préambule & Référentiels</a></li>
+          <li><a href="#definitions">2. Définitions</a></li>
+          <li><a href="#presentation">3. Présentation de KEENS.LIFE & de la Plateforme</a></li>
+          <li><a href="#responsable">4. Responsable du Traitement & Contact</a></li>
+          <li><a href="#caracteristiques">5. Caractéristiques du Traitement</a></li>
+          <li><a href="#obligations">6. Obligations de KEENS.LIFE</a></li>
+          <li><a href="#conformite">7. Déclaration de conformité</a></li>
+          <li><a href="#securite">8. Sécurité des données</a></li>
+          <li><a href="#violation">9. Violation de données</a></li>
+          <li><a href="#droits">10. Droits des personnes concernées</a></li>
+          <li><a href="#transferts">11. Flux transfrontaliers</a></li>
+          <li><a href="#sous-traitance">12. Sous-traitance</a></li>
+          <li><a href="#controle">13. Contrôle des autorités</a></li>
+          <li><a href="#cookies">14. Politique de Cookies</a></li>
+        </ul>
+      </nav>
+
+      <main>
+        <article>
+          <section id="intro">
+            <h2>1. Préambule & Référentiels</h2>
+            <p>La présente charte s’appuie sur :</p>
+            <ul>
+              <li>La loi n°78‑17 du 6 janvier 1978 modifiée (Informatique et Libertés), le <strong>RGPD</strong> n°2016/679 du 27 avril 2016, et la directive 2002/58/CE modifiée (<em>e‑Privacy</em>).</li>
+              <li>Le cas échéant, les textes et décisions des autorités de protection des données (dont la <strong>CNIL</strong>).</li>
+            </ul>
+          </section>
+
+          <section id="definitions">
+            <h2>2. Définitions</h2>
+            <ul>
+              <li><strong>Charte</strong> : le présent document décrivant les mesures relatives au <em>Traitement</em> des <em>Données Personnelles</em>.</li>
+              <li><strong>Données Personnelles</strong> : toute information se rapportant à une personne physique identifiée ou identifiable.</li>
+              <li><strong>Responsable du Traitement</strong> : l’entité qui détermine les finalités et moyens du traitement.</li>
+              <li><strong>Sous‑Traitant</strong> : l’entité qui traite des données pour le compte du Responsable du Traitement.</li>
+              <li><strong>Traitement</strong> : toute opération appliquée à des Données Personnelles (collecte, conservation, consultation, transmission, effacement, etc.).</li>
+            </ul>
+          </section>
+
+          <section id="presentation">
+            <h2>3. Présentation de KEENS.LIFE & de la Plateforme</h2>
+            <p><strong>KEENS.LIFE</strong>, société par actions simplifiée unipersonnelle au capital de 100 €, siège social : 51, quai Lawton – 33300 Bordeaux, immatriculée au RCS Bordeaux n° 991 815 721, développe la plateforme technologique <strong>Keens.life</strong> (la « Plateforme ») accessible à l’URL <a href="https://keens.life" target="_blank" rel="noopener">keens.life</a>.</p>
+            <p>La Plateforme interconnecte membres affiliés, hôtels, groupes hôteliers et lieux réceptifs (les « Affiliés ») avec les clients de KEENS.LIFE. Les Affiliés référencent leurs <strong>Prestations</strong> (expériences, contenus et offres) afin d’en faciliter la distribution automatisée.</p>
+            <p>En utilisant la Plateforme aux fins de référencement, l’Affilié accepte la collecte et l’utilisation de ses Données Personnelles selon la présente Charte.</p>
+          </section>
+
+          <section id="responsable">
+            <h2>4. Responsable du Traitement & Contact</h2>
+            <p><strong>Responsable du Traitement</strong> : KEENS.LIFE, 51 quai Lawton – 33300 Bordeaux, RCS Bordeaux n° 991 815 721.</p>
+            <p><strong>Contact RGPD</strong> : <a href="mailto:plateforme@keens.life">plateforme@keens.life</a> · Lundi‑vendredi, 9h‑19h (CET).</p>
+          </section>
+
+          <section id="caracteristiques">
+            <h2>5. Caractéristiques du Traitement</h2>
+            <h3>5.1 Nature et finalités</h3>
+            <ul>
+              <li>Référencement des Affiliés sur la Plateforme.</li>
+              <li>Accès aux services de la Plateforme et communications associées.</li>
+              <li>Réservation de Prestations par les clients KEENS.LIFE et exécution des contrats Affilié/Client.</li>
+              <li>Gestion des demandes et réclamations clients.</li>
+              <li>Recueil d’avis, enquêtes de satisfaction.</li>
+            </ul>
+
+            <h3>5.2 Modalités de collecte</h3>
+            <ul>
+              <li>Collecte directe auprès de l’Affilié (formulaires, questionnaires).</li>
+              <li>Collecte via réseaux sociaux.</li>
+              <li>Réponses fournies à des assistants conversationnels (<span class="kbd">chatbot</span>).</li>
+            </ul>
+
+            <h3>5.3 Durée du Traitement</h3>
+            <ul>
+              <li>Pendant la durée du référencement sur la Plateforme.</li>
+              <li>Puis archivage pour les durées légales de prescription et conservation.</li>
+              <li>Au‑delà : suppression ou anonymisation.</li>
+            </ul>
+
+            <h3>5.4 Personnes concernées</h3>
+            <ul>
+              <li>Personnes contactées en vue du référencement de l’Affilié.</li>
+              <li>Personnes indiquées par l’Affilié pour le référencement.</li>
+            </ul>
+
+            <h3>5.5 Typologie de données</h3>
+            <ul>
+              <li>Données d’identification et de contact : nom, prénom, adresse postale, email, téléphone, identifiants.</li>
+              <li>Données relatives à l’accès à certains outils de l’Affilié.</li>
+              <li>Données issues des comptes de réseaux sociaux (informations, commentaires, images, vidéos).</li>
+              <li>Données statistiques d’usage.</li>
+            </ul>
+
+            <h3>5.6 Opérations de traitement confiées</h3>
+            <p>KEENS.LIFE réalise des opérations de collecte auprès des personnes concernées ou issues de sources publiques, sous validation de l’Affilié.</p>
+          </section>
+
+          <section id="obligations">
+            <h2>6. Obligations de KEENS.LIFE</h2>
+            <ul>
+              <li>Traiter les données uniquement pour les finalités prévues ou obligations légales/réglementaires.</li>
+              <li>Limiter les accès et usages au cadre autorisé par l’Affilié.</li>
+              <li>Mettre en œuvre des mesures techniques et organisationnelles de sécurité adaptées.</li>
+              <li>Préserver la confidentialité (prévenir la déformation, l’endommagement, l’accès non autorisé).</li>
+              <li>Empêcher toute utilisation détournée, malveillante ou frauduleuse.</li>
+              <li>Ne pas intégrer de données tierces sans l’accord préalable de l’Affilié.</li>
+              <li>À fin d’archivage : supprimer, anonymiser ou restituer les données ; certificat de suppression sur demande.</li>
+              <li>Notifier tout changement impactant le Traitement.</li>
+              <li>Habilitations strictes, obligations de confidentialité, et engagement des personnes autorisées.</li>
+            </ul>
+            <div class="callout"><strong>Interdictions</strong> : aucun accès, copie, stockage ou divulgation de données de l’Affilié hors périmètre Plateforme, sauf instructions écrites de l’Affilié ou obligation légale.</div>
+          </section>
+
+          <section id="conformite">
+            <h2>7. Déclaration de conformité</h2>
+            <p>KEENS.LIFE garantit être en conformité avec les exigences applicables en matière de protection des données personnelles.</p>
+          </section>
+
+          <section id="securite">
+            <h2>8. Sécurité des données</h2>
+            <ul>
+              <li>Mesures techniques et organisationnelles pour prévenir la destruction, la perte, l’altération, l’accès ou la divulgation non autorisés.</li>
+              <li>Chiffrement en transit et au repos lorsque disponible, contrôle des accès, journalisation et sauvegardes.</li>
+            </ul>
+          </section>
+
+          <section id="violation">
+            <h2>9. Violation de données</h2>
+            <p>Une violation est tout incident entraînant la destruction, la perte, l’altération ou la divulgation non autorisée, ou l’accès non autorisé à des Données Personnelles.</p>
+            <p>En cas de violation affectant le Traitement confié, KEENS.LIFE :</p>
+            <ol>
+              <li>Collabore pour investiguer et remédier aussi rapidement que possible.</li>
+              <li>Informe promptement l’Affilié des investigations et résultats.</li>
+              <li>Notifie sans délai injustifié l’Affilié par e‑mail de toute violation pertinente et précise : (i) la nature et conséquences, (ii) mesures prises/proposées, (iii) contacts utiles, (iv) estimation des personnes potentiellement impactées si possible.</li>
+            </ol>
+            <p>KEENS.LIFE coopère afin de permettre à l’Affilié de remplir ses obligations. En qualité de responsable du traitement, KEENS.LIFE assure les notifications légales nécessaires auprès de l’autorité de contrôle et, le cas échéant, des personnes concernées.</p>
+          </section>
+
+          <section id="droits">
+            <h2>10. Droits des personnes concernées</h2>
+            <p>Les personnes concernées disposent des droits d’accès, rectification, effacement, opposition, limitation et portabilité. Ces droits s’exercent auprès de : <a href="mailto:plateforme@keens.life">plateforme@keens.life</a>.</p>
+          </section>
+
+          <section id="transferts">
+            <h2>11. Flux transfrontaliers</h2>
+            <p>L’Affilié consent à ce que certaines données soient accessibles hors de l’UE. KEENS.LIFE met en place les garanties appropriées pour ces transferts (ex. Clauses Contractuelles Types et mesures additionnelles).</p>
+          </section>
+
+          <section id="sous-traitance">
+            <h2>12. Sous‑traitance</h2>
+            <ul>
+              <li>Sous‑traitance uniquement sur accord préalable, écrit et exprès de l’Affilié.</li>
+              <li>Mission strictement nécessaire et proportionnée.</li>
+              <li>Choix de sous‑traitants présentant des garanties suffisantes (sécurité, conformité, confidentialité).</li>
+              <li>Responsabilité de KEENS.LIFE à l’égard des obligations non respectées par ses sous‑traitants.</li>
+              <li>Audits et vérifications possibles par l’Affilié, y compris directement auprès du sous‑traitant.</li>
+            </ul>
+          </section>
+
+          <section id="controle">
+            <h2>13. Contrôle des autorités</h2>
+            <p>En cas de contrôle par une autorité compétente :</p>
+            <ul>
+              <li>Si le contrôle porte sur les traitements dont KEENS.LIFE est responsable, KEENS.LIFE en assure seule la gestion, sans divulguer de données de l’Affilié.</li>
+              <li>Si le contrôle concerne des traitements réalisés au nom de l’Affilié, KEENS.LIFE en informe l’Affilié (sauf interdiction légale) et s’abstient de tout engagement pour le compte de l’Affilié.</li>
+              <li>En cas de contrôle chez l’Affilié portant sur des prestations délivrées par KEENS.LIFE, cette dernière coopère et fournit les informations nécessaires.</li>
+            </ul>
+          </section>
+
+          <section id="cookies">
+            <h2>14. Politique de Cookies</h2>
+            <p>La Plateforme peut déposer des traceurs (« Cookies ») sur le terminal de l’utilisateur afin de collecter des données de navigation. Ces cookies sont déposés par KEENS.LIFE ou ses prestataires pour ses besoins propres.</p>
+
+            <h3>14.1 Catégories de Cookies</h3>
+            <ul>
+              <li><strong>Cookies strictement nécessaires</strong> : indispensables au fonctionnement technique du Site et à la fourniture du service (analyses agrégées non identifiantes).</li>
+              <li><strong>Cookies fonctionnels</strong> : facilitent l’authentification, l’usage du compte, l’envoi de notifications acceptées, l’analyse d’audience et de navigation (tests d’affichages/fonctionnalités). Analyses agrégées.</li>
+              <li><strong>Cookies analytiques</strong> : améliorent les performances via l’analyse détaillée des parcours (zones de clics, pages consultées). Analyses agrégées.</li>
+              <li><strong>Personnalisation du contenu</strong> : permettent d’adapter les bannières et communications aux centres d’intérêt (navigation, historique d’achats). Opposition possible à tout moment.</li>
+            </ul>
+
+            <h3>14.2 Gestion des Cookies</h3>
+            <p>Le dépôt de certains cookies est soumis au <strong>consentement</strong>. Un bandeau d’information et un <em>centre de préférences</em> (« Paramétrer les cookies ») permettent de gérer les choix à tout moment.</p>
+            <p>Le navigateur peut également être configuré pour : (i) accepter/refuser globalement les cookies, (ii) proposer au cas par cas, (iii) refuser leur enregistrement. Ce paramétrage peut modifier les conditions d’accès à certains services.</p>
+          </section>
+
+          <div class="hr" role="separator" aria-hidden="true"></div>
+          <p class="meta">📝 Document informatif. Adapter si nécessaire selon l’environnement technique et contractuel.
+          <br>Contact : <a href="mailto:plateforme@keens.life">plateforme@keens.life</a></p>
+        </article>
+
+        <footer>
+          © <span class="year">2025</span> <a href="https://keens.life" target="_blank" rel="noopener">keens.life</a> · Tous droits réservés
+        </footer>
+      </main>
+    </div>
+  </div>
+  <script>
+    document.querySelectorAll('.year').forEach(n=>n.textContent=new Date().getFullYear());
+  </script>
+</body>
+</html>
